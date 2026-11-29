@@ -28,7 +28,7 @@ Palotch ("the extension") synchronizes video playback between people in the same
 
 6. **IP address exposure to peers and STUN servers.** When connected peer-to-peer, WebRTC reveals your IP address to the other members of your room. To discover a direct route, the extension contacts public STUN servers (currently operated by Google, Xiaomi, Mango TV, and Bilibili), which see your IP address under their own privacy policies. You can change the STUN list in the extension settings. TURN is not used.
 
-7. **Local storage.** Settings, room state, the “Follow host” / 「完全跟随」 checkbox (off by default), your random device ID, and cached Pro activation status are stored in your browser (`chrome.storage`) and are only sent to our server when verifying a Pro license, unbinding a device, or creating a Pro room. The follow checkbox itself is never uploaded.
+7. **Local storage.** Settings, room state, the “Follow host” checkbox (off by default), your random device ID, and cached Pro activation status are stored in your browser (`chrome.storage`) and are only sent to our server when verifying a Pro license, unbinding a device, or creating a Pro room. The follow checkbox itself is never uploaded.
 
 ## Site access and “Follow host”
 If you grant access to sites, the content script looks for a standard HTML5 video player so it can read playback state (current time, paused, speed) and the bound tab’s URL and title. It does not transmit page HTML, page text, images, audio, or video.
